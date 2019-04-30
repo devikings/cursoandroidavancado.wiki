@@ -1,5 +1,4 @@
-> Siga abaixo os passos antes de começar acompanhar o curso.
-***
+Siga abaixo os passos antes de começar acompanhar o curso.
 
 1) Faça a instalação do Android Studio para a sua versão de sistema.
 - [Windows x32](https://drive.google.com/open?id=13ZGmqal0kvOba9BPqacJ0BYvShp6MvKS)
